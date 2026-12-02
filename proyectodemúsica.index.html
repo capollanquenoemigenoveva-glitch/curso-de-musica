@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MELODÍA E INSTRUMENTAL | Sistema Musical Inclusivo - La Paz</title>
+<meta name="description" content="Proyecto de Grado: Sistema de Control y Administración Musical Inclusivo Melodía e Instrumental. Noemí Genoveva Capo Llanque.">
+<style>
+:root{--naranja:#ff8a3d;--amarillo:#ffd166;--morado:#5b2a86;--oscuro:#2b1440;--texto:#3d3350}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;scroll-behavior:smooth}
+body{background:#fffaf3;color:var(--texto)}
+header{background:linear-gradient(120deg,#ffd166,#ff8a3d,#c86bff);padding:28px 15px;text-align:center}
+.logo{color:var(--oscuro);font-size:32px;font-weight:bold;letter-spacing:3px}
+.eslogan{margin-top:8px;color:#4a2b00;font-weight:bold}
+nav{background:var(--morado);padding:15px 8px;text-align:center;position:sticky;top:0;z-index:100}
+nav a{color:white;text-decoration:none;margin:0 10px;font-weight:bold;font-size:13px;display:inline-block}
+nav a:hover{color:#ffd166}
+.portada{min-height:380px;padding:70px 20px;text-align:center;background:linear-gradient(135deg,#fff3d6,#e8ddfa)}
+.portada h1{color:var(--morado);font-size:36px;margin-bottom:15px}
+.portada p{font-size:17px;line-height:1.7;max-width:700px;margin:auto}
+.boton{display:inline-block;margin:10px 5px 0;background:#ff8a3d;color:white;padding:14px 24px;border-radius:30px;text-decoration:none;font-weight:bold}
+.boton:hover{background:var(--morado)}
+.boton.claro{background:white;color:var(--morado);border:2px solid var(--morado)}
+section{padding:55px 20px}
+.titulo{text-align:center;color:var(--morado);font-size:30px;margin-bottom:15px}
+.subtitulo{text-align:center;color:#806d84;margin:0 auto 30px;max-width:750px;line-height:1.7}
+.caja{max-width:1000px;margin:auto;background:white;border-radius:18px;padding:28px 22px;box-shadow:0 5px 18px #9b6c9b20;border:1px solid #f2e1ef}
+.caja p,.caja li{line-height:1.8;font-size:15px}
+.caja ul{padding-left:20px;margin:10px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;max-width:1100px;margin:30px auto 0}
+.tarjeta{background:white;border-radius:16px;padding:25px 18px;box-shadow:0 4px 15px #9b6c9b18;border:1px solid #f2e1ef;text-align:center}
+.tarjeta h3{color:var(--morado);margin-bottom:10px}
+.tarjeta p{font-size:14px;line-height:1.6;color:#746879}
+.tarjeta .icono{font-size:38px;margin-bottom:10px}
+.pasos{max-width:900px;margin:auto}
+.paso{display:flex;gap:15px;background:white;border-radius:15px;padding:18px;margin-bottom:15px;box-shadow:0 4px 12px #9b6c9b15;align-items:center}
+.paso b{background:var(--morado);color:white;min-width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px}
+.demo{background:#f5e9fa;text-align:center}
+input,select{width:100%;padding:13px;border:2px solid #e4c5e0;border-radius:12px;font-size:15px;outline:none;margin-bottom:12px}
+input:focus,select:focus{border-color:var(--morado)}
+label{font-weight:bold;font-size:14px;display:block;margin:12px 0 5px;text-align:left;color:var(--morado)}
+.form-demo{max-width:550px;margin:auto;background:white;padding:25px;border-radius:18px;box-shadow:0 5px 20px #9b6c9b20}
+.aviso{padding:12px;border-radius:10px;margin-top:10px;display:none;font-weight:bold}
+.tabla{width:100%;border-collapse:collapse;margin-top:15px;font-size:14px}
+.tabla th,.tabla td{border:1px solid #eedcf3;padding:10px;text-align:left}
+.tabla th{background:var(--morado);color:white}
+.nosotros{background:#fff3d6;text-align:center}
+.nosotros p{max-width:800px;margin:15px auto;line-height:1.8}
+.contacto{text-align:center}
+.datos{max-width:700px;margin:auto;background:white;border-radius:18px;padding:30px 20px;box-shadow:0 5px 20px #9b6c9b20}
+.datos p{margin:15px 0;line-height:1.6}
+footer{background:var(--oscuro);color:white;text-align:center;padding:30px 15px;line-height:1.8}
+footer h2{letter-spacing:4px;margin-bottom:8px}
+.whatsapp{position:fixed;right:20px;bottom:20px;z-index:200;background:#20bd68;color:white;padding:14px 20px;border-radius:35px;text-decoration:none;font-weight:bold;box-shadow:0 4px 15px #0003}
+@media(max-width:600px){.logo{font-size:26px}.portada h1{font-size:28px}nav a{margin:5px 6px;font-size:11px}.titulo{font-size:25px}.paso{flex-direction:column;text-align:center}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">🎵 MELODÍA E INSTRUMENTAL 🎶</div>
+<p class="eslogan">Música para todos • Sistema de Control y Administración Musical Inclusivo • La Paz</p>
+</header>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#problema">Problema</a>
+<a href="#modulos">Módulos</a>
+<a href="#demo">Demo Ensayo</a>
+<a href="#metodologia">Metodología</a>
+<a href="#proyecto-vida">Proyecto de Vida</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+<div class="portada" id="inicio">
+<h1>Sistema de Control y Administración Musical Inclusivo</h1>
+<p>En la institución, el grupo musical se organiza en cuadernos. Eso provoca pérdida de instrumentos, desorden en ensayos y exclusión de estudiantes con discapacidad.<br><br>
+<b>MELODÍA E INSTRUMENTAL</b> propone un sistema ordenado e inclusivo para registrar estudiantes, controlar instrumentos, organizar ensayos y adaptar la música para todos.</p>
+<a href="#demo" class="boton">Probar Demo de Ensayo</a>
+<a href="#modulos" class="boton claro">Ver Módulos</a>
+</div>
+
+<section id="problema">
+<h2 class="titulo">1. Introducción y Planteamiento del Problema</h2>
+<p class="subtitulo">Proyecto de Grado - Noemí Genoveva Capo Llanque</p>
+<div class="caja">
+<p><b>Problema Central:</b> ¿Cómo mejorar el control y la administración de las actividades musicales y lograr la participación inclusiva de todos los estudiantes mediante el Sistema "Melodía e Instrumental"?</p>
+<p style="margin-top:15px"><b>Causas:</b></p>
+<ul>
+<li>Falta de un sistema de control musical</li>
+<li>Registro manual en cuadernos que se pierden</li>
+<li>Pérdida y deterioro de instrumentos</li>
+<li>Falta de material musical adaptado e inclusivo</li>
+</ul>
+<p><b>Efectos:</b></p>
+<ul>
+<li>Desorden en ensayos y presentaciones</li>
+<li>Exclusión de estudiantes con discapacidad</li>
+<li>Desmotivación del grupo musical</li>
+<li>Mala administración de los instrumentos</li>
+</ul>
+</div>
+<div class="grid">
+<div class="tarjeta"><div class="icono">📓</div><h3>Antes: Manual</h3><p>Cuadernos, instrumentos perdidos, ensayos desordenados y estudiantes excluidos.</p></div>
+<div class="tarjeta"><div class="icono">🎵</div><h3>Ahora: MELODÍA E INSTRUMENTAL</h3><p>Todo digital y ordenado, con control de instrumentos y música para todos.</p></div>
+<div class="tarjeta"><div class="icono">✨</div><h3>Resultado</h3><p>100% de control de instrumentos, ensayos ordenados e inclusión real.</p></div>
+</div>
+</section>
+
+<section id="modulos" style="background:#fdf7fb">
+<h2 class="titulo">2. Desarrollo e Innovación - Módulos del Sistema</h2>
+<p class="subtitulo">La innovación es pasar de lo manual a lo digital e inclusivo, con materiales adaptados para que nadie quede fuera de la música.</p>
+<div class="grid">
+<div class="tarjeta"><div class="icono">🧑‍🎓</div><h3>Módulo de Estudiantes</h3><p>Nombre, curso, instrumento y necesidad educativa. Historial de participación.</p></div>
+<div class="tarjeta"><div class="icono">🎻</div><h3>Módulo de Instrumentos</h3><p>Guitarra, charango, flauta, violín, tambor. Préstamo, devolución y estado.</p></div>
+<div class="tarjeta"><div class="icono">📅</div><h3>Módulo de Ensayos</h3><p>Calendario: Estudiante + Instrumento + Fecha + Hora, evitando choques.</p></div>
+<div class="tarjeta"><div class="icono">♿</div><h3>Módulo Inclusivo</h3><p>Partituras en braille, señas, colores, pictogramas y audios adaptados.</p></div>
+<div class="tarjeta"><div class="icono">🎤</div><h3>Módulo de Presentaciones</h3><p>Registro de actos, festivales y presentaciones del grupo musical.</p></div>
+<div class="tarjeta"><div class="icono">📊</div><h3>Módulo de Reportes</h3><p>Lista de asistencia, instrumentos prestados y estudiantes más participativos.</p></div>
+</div>
+<div class="caja" style="margin-top:30px">
+<h3 style="color:var(--morado);margin-bottom:10px">Marco Referencial</h3>
+<p><b>Teórico:</b> Sistema de Control, Administración, Educación Musical, Educación Inclusiva.</p>
+<p><b>Conceptual:</b> Estudiante, Instrumento, Ensayo, Melodía, Ritmo, Inclusión.</p>
+<p><b>Legal:</b> Ley de Educación N° 070 "Avelino Siñani - Elizardo Pérez", Reglamento de Proyecto de Grado.</p>
+</div>
+</section>
+
+<section id="demo" class="demo">
+<h2 class="titulo">3. Demo del Sistema - Prueba un Ensayo</h2>
+<p class="subtitulo">Así funcionará MELODÍA E INSTRUMENTAL. Llena los datos y haz clic en Registrar Ensayo. No se cruza con otro ensayo igual.</p>
+<div class="form-demo">
+<label>Nombre del Estudiante</label>
+<input type="text" id="nombre" placeholder="Ej: Noemí Capo">
+<label>Curso</label>
+<select id="curso"><option>1ro de Secundaria</option><option>2do de Secundaria</option><option>3ro de Secundaria</option><option>4to de Secundaria</option><option>5to de Secundaria</option><option>6to de Secundaria</option></select>
+<label>Instrumento</label>
+<select id="instrumento"><option>Guitarra</option><option>Charango</option><option>Flauta</option><option>Violín</option><option>Tambor</option><option>Zampoña</option></select>
+<label>Necesidad / Adaptación</label>
+<select id="adaptacion"><option>Sin adaptación</option><option>Partitura en Braille</option><option>Señas y vibración</option><option>Colores y pictogramas</option><option>Ritmo sencillo</option></select>
+<label>Fecha de Ensayo</label>
+<input type="date" id="fecha">
+<label>Hora</label>
+<input type="time" id="hora">
+<button class="boton" style="width:100%;border:none;cursor:pointer" onclick="registrar()">Registrar Ensayo</button>
+<div id="aviso" class="aviso"></div>
+</div>
+<div class="caja" style="margin-top:25px">
+<h3 style="color:var(--morado)">Ensayos Registrados - Demo</h3>
+<table class="tabla"><thead><tr><th>Estudiante</th><th>Instrumento</th><th>Adaptación</th><th>Fecha</th><th>Hora</th></tr></thead><tbody id="tablaReservas"><tr><td>Ejemplo: Noemí</td><td>Guitarra</td><td>Sin adaptación</td><td>2026-11-25</td><td>15:00</td></tr></tbody></table>
+</div>
+</section>
+
+<section id="metodologia">
+<h2 class="titulo">4. Metodología y Resultados Esperados</h2>
+<div class="pasos">
+<div class="paso"><b>1</b><p><b>Análisis:</b> Observación del grupo musical, entrevista al director y encuesta a estudiantes.</p></div>
+<div class="paso"><b>2</b><p><b>Diseño:</b> Diseño del sistema de registro, control de instrumentos y material inclusivo.</p></div>
+<div class="paso"><b>3</b><p><b>Desarrollo:</b> Elaboración de fichas, planillas, partituras adaptadas y sistema en HTML / Visual Basic + Base de Datos.</p></div>
+<div class="paso"><b>4</b><p><b>Pruebas:</b> Verificación de ensayos sin choques y control de préstamo de instrumentos.</p></div>
+<div class="paso"><b>5</b><p><b>Implementación:</b> Aplicación en el grupo musical, capacitación y manual de uso.</p></div>
+</div>
+<div class="grid">
+<div class="tarjeta"><h3>Tipo de Investigación</h3><p>Descriptiva, de Campo y Aplicada</p></div>
+<div class="tarjeta"><h3>Método</h3><p>Observación, Encuesta y Entrevista</p></div>
+<div class="tarjeta"><h3>Resultados</h3><p>Sistema funcional, instrumentos controlados, ensayos ordenados e inclusión real.</p></div>
+</div>
+</section>
+
+<section id="proyecto-vida" style="background:#fff3d6;text-align:center">
+<h2 class="titulo">5. Proyecto de Vida</h2>
+<p class="subtitulo">Con este proyecto pretendo obtener mi título y demostrar que la música es para todos.</p>
+<div class="caja" style="text-align:left">
+<p>A futuro, quiero seguir estudiando, perfeccionar este sistema para otras instituciones y formar un grupo musical inclusivo en La Paz, donde todos los estudiantes, con o sin discapacidad, puedan tocar, cantar y brillar, manteniendo mi lema de <b>la música es para todos</b>.</p>
+<p style="margin-top:10px"><b>Conclusión:</b> El Sistema "Melodía e Instrumental" es viable y necesario para organizar la música y lograr una verdadera inclusión en la institución.</p>
+<p style="margin-top:10px"><b>Recomendaciones:</b> Implementar el sistema, cuidar los instrumentos, capacitar al grupo y en futuras versiones incorporar audios, videos y una aplicación móvil.</p>
+<p style="margin-top:10px"><b>Bibliografía:</b> Ley de Educación N° 070, UNESCO (2008) Educación Inclusiva, Willems (2011) Bases Psicológicas de la Educación Musical, Chiavenato (2014) Administración, Normas APA 7ma Edición.</p>
+</div>
+</section>
+
+<section class="nosotros" id="nosotros">
+<h2 class="titulo">Conoce MELODÍA E INSTRUMENTAL</h2>
+<p>Proyecto creado por <strong>Noemí Genoveva Capo Llanque</strong>, dedicado a la música, la organización y la inclusión.</p>
+<p>Mi propósito es que cada estudiante se sienta parte del grupo, sin importar sus diferencias, y que la música una a todos.</p>
+</section>
+
+<section class="contacto" id="contacto">
+<h2 class="titulo">Contáctanos</h2>
+<div class="datos">
+<p><strong>Autora:</strong><br>Noemí Genoveva Capo Llanque</p>
+<p><strong>Proyecto:</strong><br>Sistema de Control y Administración Musical Inclusivo "Melodía e Instrumental"</p>
+<p><strong>Ubicación:</strong><br>La Paz, Bolivia</p>
+<p><strong>Horario de ensayos:</strong><br>De 15:00 a 17:00</p>
+<a class="boton" href="#demo">Registrar un Ensayo</a>
+</div>
+</section>
+
+<footer>
+<h2>🎵 MELODÍA E INSTRUMENTAL 🎶</h2>
+<p>Música para todos • Sistema Musical Inclusivo</p>
+<p>Noemí Genoveva Capo Llanque • La Paz</p>
+<p>© 2026 MELODÍA E INSTRUMENTAL. Todos los derechos reservados.</p>
+</footer>
+
+<a class="whatsapp" href="#demo" target="_blank">🎵 Registrar</a>
+
+<script>
+let reservas = [{nombre:"Noemí",instrumento:"Guitarra",adaptacion:"Sin adaptación",fecha:"2026-11-25",hora:"15:00"}];
+function registrar(){
+let n=document.getElementById("nombre").value.trim();
+let inst=document.getElementById("instrumento").value;
+let ad=document.getElementById("adaptacion").value;
+let f=document.getElementById("fecha").value;
+let h=document.getElementById("hora").value;
+let aviso=document.getElementById("aviso");
+if(!n||!f||!h){aviso.style.display="block";aviso.style.background="#ffe0e0";aviso.style.color="#a00";aviso.textContent="Por favor completa nombre, fecha y hora.";return;}
+let choque=reservas.find(r=>r.fecha===f && r.hora===h && r.instrumento===inst);
+if(choque){aviso.style.display="block";aviso.style.background="#ffe0e0";aviso.style.color="#a00";aviso.textContent="⚠️ Ya existe un ensayo con ese instrumento en esa fecha y hora. Elige otra hora.";return;}
+reservas.push({nombre:n,instrumento:inst,adaptacion:ad,fecha:f,hora:h});
+let tabla=document.getElementById("tablaReservas");
+tabla.innerHTML="";
+reservas.forEach(r=>{tabla.innerHTML+=`<tr><td>${r.nombre}</td><td>${r.instrumento}</td><td>${r.adaptacion}</td><td>${r.fecha}</td><td>${r.hora}</td></tr>`;});
+aviso.style.display="block";aviso.style.background="#d8ffd8";aviso.style.color="#0a6a0a";
+aviso.textContent="✅ Ensayo registrado correctamente para "+n+" - "+inst;
+document.getElementById("nombre").value="";
+}
+</script>
+</body>
+</html>
